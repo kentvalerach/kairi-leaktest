@@ -1,5 +1,7 @@
 # kairi-leaktest
 
+**Live demo:** [kairi-leaktest.streamlit.app](https://kairi-leaktest.streamlit.app). It runs on simulated data. If you upload a CSV there, the file is sent to the hosting service: do not upload confidential measurements; run the app locally for those (see *Dashboard* below). The free hosting puts the app to sleep after some days without visits; press the wake-up button and wait a minute.
+
 Pressure-decay leak testing with **real-gas properties** (CoolProp). It turns pressure and temperature readings of a closed volume into a leak rate with an uncertainty, and shows why looking at pressure alone can be badly wrong.
 
 Independent open-source work. It uses only physics and simulated data; no measurements from any company or site.

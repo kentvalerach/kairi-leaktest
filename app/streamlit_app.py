@@ -150,7 +150,8 @@ with tab1:
 with tab2:
     st.subheader("Analyse your own test")
     st.write("CSV with time (s), pressure and the **gas** temperature (not only ambient). "
-             "Nothing is stored; the file is processed in memory.")
+             "The app does not keep the file, but on a hosted copy it is sent to the host: "
+             "do not upload confidential data there; run the app locally for those.")
     up = st.file_uploader("CSV file", type=["csv", "txt"])
     c1, c2 = st.columns(2)
     sep = c1.selectbox("Separator", [",", ";", "\t"], format_func=lambda s: {"\t": "tab"}.get(s, s))
